@@ -1,7 +1,8 @@
 # Bike Sales Excel Dashboard Project:  
 
 **Project Description**  
-This project involves creating a comprehensive dashboard for bike sales, utilizing data cleaning, pivot tables, and visualizations. The goal is to provide a user-friendly dashboard where users can interact with the data, exploring bike sales insights based on various demographics.
+This project involves creating a comprehensive dashboard for bike sales, utilizing data cleaning, pivot tables, and visualizations. The goal is to provide a user-friendly dashboard where users can interact with the data, exploring bike sales insights based on various demographics.  
+
 <img width="482" height="286" alt="image" src="https://github.com/user-attachments/assets/bf0c7c56-bed4-4a17-8e9a-9d5f8987775a" />
 
 
